@@ -1,0 +1,15 @@
+import java.util.Arrays;
+
+class SolutionTest {
+    public static void main(String[] args) {
+        Solution s = new Solution();
+        check(s, new int[]{1, 1, 2}, 1, 2);
+        check(s, new int[]{0, 0, 1, 1, 1, 2, 2, 3, 3, 4}, 0, 1, 2, 3, 4);
+        check(s, new int[]{7}, 7);
+    }
+
+    private static void check(Solution s, int[] nums, int... expected) {
+        int k = s.removeDuplicates(nums);
+        Check.equal(Arrays.toString(expected), Arrays.toString(Arrays.copyOf(nums, k)));
+    }
+}
