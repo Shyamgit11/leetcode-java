@@ -15,4 +15,15 @@ Accepted solutions, one folder per problem, grouped by difficulty.
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary search | O(log n) | O(1) | [Java](easy/0278-first-bad-version/Solution.java) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Shared node of two edges | O(1) | O(1) | [Java](easy/1791-find-center-of-star-graph/Solution.java) |
 
-`ListNode` (21) and `VersionControl` (278) are classes LeetCode provides, so those two files need them to compile on their own.
+See [NOTES.md](NOTES.md) for the pattern behind each problem.
+
+## Running the tests
+
+You need a JDK and Bash.
+
+```bash
+./run-tests.sh            # every problem
+./run-tests.sh 0015 0021  # only these
+```
+
+`support/` holds local versions of the classes LeetCode provides (`ListNode`, `VersionControl`) and a small assertion helper.
