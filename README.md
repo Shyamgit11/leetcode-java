@@ -1,0 +1,18 @@
+# LeetCode solutions in Java
+
+Accepted solutions, one folder per problem, grouped by difficulty.
+
+| # | Problem | Level | Approach | Time | Space | Code |
+|---|---|---|---|---|---|---|
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse half the digits | O(log n) | O(1) | [Java](easy/0009-palindrome-number/Solution.java) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [Java](medium/0011-container-with-most-water/Solution.java) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Right-to-left scan | O(n) | O(1) | [Java](easy/0013-roman-to-integer/Solution.java) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Shrink the prefix | O(total characters) | O(length of first word) | [Java](easy/0014-longest-common-prefix/Solution.java) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + two pointers | O(n²) | O(log n) besides output | [Java](medium/0015-3sum/Solution.java) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Dummy head + merge | O(n + m) | O(1) | [Java](easy/0021-merge-two-sorted-lists/Solution.java) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Read/write pointers | O(n) | O(1) | [Java](easy/0026-remove-duplicates-from-sorted-array/Solution.java) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Check every start | O(n × m) | O(1) | [Java](easy/0028-find-the-index-of-the-first-occurrence-in-a-string/Solution.java) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary search | O(log n) | O(1) | [Java](easy/0278-first-bad-version/Solution.java) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Shared node of two edges | O(1) | O(1) | [Java](easy/1791-find-center-of-star-graph/Solution.java) |
+
+`ListNode` (21) and `VersionControl` (278) are classes LeetCode provides, so those two files need them to compile on their own.
