@@ -1,0 +1,25 @@
+# Revision notes
+
+The pattern behind each problem, and the mistake to watch for.
+
+## Two pointers
+- **11. Container With Most Water:** move the shorter wall. The width shrinks on every move, so keeping the shorter wall can never give a bigger area.
+- **15. 3Sum:** sort, fix one number, then close in from both ends. Skip repeats of the first number *and* of the left pointer, or triplets repeat.
+- **26. Remove Duplicates from Sorted Array:** one pointer reads, one marks where to write. This relies on the array being sorted.
+
+## Binary search
+- **278. First Bad Version:** when `mid` is bad, keep it (`right = mid`), because it may be the first one. Use `left + (right - left) / 2` to avoid overflow.
+
+## Linked lists
+- **21. Merge Two Sorted Lists:** a dummy head removes the special case for the first node. Attach the leftover list at the end.
+
+## Strings
+- **14. Longest Common Prefix:** shrink the prefix until each word starts with it. The empty string always matches, so the loop ends.
+- **28. First Occurrence in a String:** stop at `i + m <= n`. KMP would bring O(n × m) down to O(n + m).
+
+## Math
+- **9. Palindrome Number:** reverse only half the digits, which avoids overflow. Numbers ending in 0 need their own check.
+- **13. Roman to Integer:** read right to left and subtract a value that is smaller than the one after it.
+
+## Graphs
+- **1791. Find Center of Star Graph:** any two edges share the center, so two edges are enough.
