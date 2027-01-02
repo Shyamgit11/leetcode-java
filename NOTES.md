@@ -26,3 +26,6 @@ The pattern behind each problem, and the mistake to watch for.
 
 ## Graphs
 - **1791. Find Center of Star Graph:** any two edges share the center, so two edges are enough.
+
+## Dynamic programming
+- **70. Climbing Stairs:** the last move is 1 or 2 steps, so `ways(i) = ways(i - 1) + ways(i - 2)`. Only the last two values are needed.
