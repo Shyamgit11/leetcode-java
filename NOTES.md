@@ -21,6 +21,7 @@ The pattern behind each problem, and the mistake to watch for.
 ## Math
 - **9. Palindrome Number:** reverse only half the digits, which avoids overflow. Numbers ending in 0 need their own check.
 - **13. Roman to Integer:** read right to left and subtract a value that is smaller than the one after it.
+- **66. Plus One:** stop at the first digit below 9. Only an all-9s number needs a longer array.
 
 ## Graphs
 - **1791. Find Center of Star Graph:** any two edges share the center, so two edges are enough.
