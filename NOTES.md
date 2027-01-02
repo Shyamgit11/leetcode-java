@@ -16,6 +16,7 @@ The pattern behind each problem, and the mistake to watch for.
 ## Strings
 - **14. Longest Common Prefix:** shrink the prefix until each word starts with it. The empty string always matches, so the loop ends.
 - **28. First Occurrence in a String:** stop at `i + m <= n`. KMP would bring O(n × m) down to O(n + m).
+- **1796. Second Largest Digit in a String:** track the top two in one pass. Ignore a digit equal to the largest, or repeats count as second.
 
 ## Math
 - **9. Palindrome Number:** reverse only half the digits, which avoids overflow. Numbers ending in 0 need their own check.
