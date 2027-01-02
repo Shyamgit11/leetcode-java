@@ -4,6 +4,7 @@ Accepted solutions, one folder per problem, grouped by difficulty.
 
 | # | Problem | Level | Approach | Time | Space | Code |
 |---|---|---|---|---|---|---|
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Digit-by-digit sum with carry | O(max(n, m)) | O(1) besides output | [Java](medium/0002-add-two-numbers/Solution.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse half the digits | O(log n) | O(1) | [Java](easy/0009-palindrome-number/Solution.java) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two pointers | O(n) | O(1) | [Java](medium/0011-container-with-most-water/Solution.java) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Right-to-left scan | O(n) | O(1) | [Java](easy/0013-roman-to-integer/Solution.java) |

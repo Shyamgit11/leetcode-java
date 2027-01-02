@@ -13,6 +13,7 @@ The pattern behind each problem, and the mistake to watch for.
 
 ## Linked lists
 - **21. Merge Two Sorted Lists:** a dummy head removes the special case for the first node. Attach the leftover list at the end.
+- **2. Add Two Numbers:** loop while either list *or the carry* is left. Forgetting the carry loses the last digit of 5 + 5.
 
 ## Strings
 - **14. Longest Common Prefix:** shrink the prefix until each word starts with it. The empty string always matches, so the loop ends.
