@@ -9,6 +9,7 @@ The pattern behind each problem, and the mistake to watch for.
 
 ## Binary search
 - **278. First Bad Version:** when `mid` is bad, keep it (`right = mid`), because it may be the first one. Use `left + (right - left) / 2` to avoid overflow.
+- **69. Sqrt(x):** search for the largest `mid` that fits. Compare `mid <= x / mid`, because `mid * mid` can overflow.
 
 ## Linked lists
 - **21. Merge Two Sorted Lists:** a dummy head removes the special case for the first node. Attach the leftover list at the end.
